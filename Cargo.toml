@@ -1,0 +1,24 @@
+[package]
+name = "rustchef"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[[bin]]
+name = "rustchef"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", default-features = false, features = ["derive", "std", "help", "usage", "error-context"] }
+thiserror = "2"
+base64 = "0.22"
+hex = "0.4"
+urlencoding = "2"
+md-5 = "0.10"
+sha1 = "0.10"
+sha2 = "0.10"
+regex = "1"
+
+[dev-dependencies]
+assert_cmd = "2"
+predicates = "3"

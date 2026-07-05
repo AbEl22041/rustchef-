@@ -1,0 +1,2 @@
+    Checking rustchef v0.1.0 (C:\Users\welle\OneDrive\Bureau\mini_projet_rust)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.23s

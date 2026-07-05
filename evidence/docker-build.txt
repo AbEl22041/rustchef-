@@ -1,0 +1,126 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 315B 0.0s done
+#1 DONE 0.0s
+
+#2 [auth] library/rust:pull token for registry-1.docker.io
+#2 DONE 0.0s
+
+#3 [auth] library/debian:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#4 [internal] load metadata for docker.io/library/debian:bookworm-slim
+#4 DONE 1.3s
+
+#5 [internal] load metadata for docker.io/library/rust:slim
+#5 DONE 1.3s
+
+#6 [internal] load .dockerignore
+#6 transferring context: 99B done
+#6 DONE 0.0s
+
+#7 [internal] load build context
+#7 DONE 0.0s
+
+#8 [builder 1/4] FROM docker.io/library/rust:slim@sha256:31ee7fc65186be7e0e0ccb3f2ca305f14e4739e7642a1ae65753aa5d7b874523
+#8 resolve docker.io/library/rust:slim@sha256:31ee7fc65186be7e0e0ccb3f2ca305f14e4739e7642a1ae65753aa5d7b874523 0.1s done
+#8 DONE 0.1s
+
+#9 [runtime 1/2] FROM docker.io/library/debian:bookworm-slim@sha256:60eac759739651111db372c07be67863818726f754804b8707c90979bda511df
+#9 resolve docker.io/library/debian:bookworm-slim@sha256:60eac759739651111db372c07be67863818726f754804b8707c90979bda511df
+#9 resolve docker.io/library/debian:bookworm-slim@sha256:60eac759739651111db372c07be67863818726f754804b8707c90979bda511df 0.1s done
+#9 DONE 0.1s
+
+#7 [internal] load build context
+#7 transferring context: 25.00kB 0.0s done
+#7 DONE 0.0s
+
+#10 [builder 2/4] WORKDIR /build
+#10 CACHED
+
+#11 [builder 3/4] COPY . .
+#11 DONE 0.1s
+
+#12 [builder 4/4] RUN cargo build --release
+#12 0.399     Updating crates.io index
+#12 3.190  Downloading crates ...
+#12 3.631   Downloaded block-buffer v0.10.4
+#12 3.696   Downloaded hex v0.4.3
+#12 3.705   Downloaded md-5 v0.10.6
+#12 3.722   Downloaded version_check v0.9.5
+#12 3.727   Downloaded urlencoding v2.1.3
+#12 3.779   Downloaded cpufeatures v0.2.17
+#12 3.794   Downloaded generic-array v0.14.7
+#12 3.814   Downloaded heck v0.5.0
+#12 3.818   Downloaded cfg-if v1.0.4
+#12 3.840   Downloaded digest v0.10.7
+#12 3.848   Downloaded crypto-common v0.1.7
+#12 3.852   Downloaded sha2 v0.10.9
+#12 3.863   Downloaded thiserror-impl v2.0.18
+#12 3.870   Downloaded sha1 v0.10.6
+#12 3.876   Downloaded thiserror v2.0.18
+#12 3.905   Downloaded clap_lex v1.1.0
+#12 3.909   Downloaded proc-macro2 v1.0.106
+#12 3.917   Downloaded clap v4.6.1
+#12 3.946   Downloaded unicode-ident v1.0.24
+#12 3.958   Downloaded base64 v0.22.1
+#12 3.978   Downloaded memchr v2.8.2
+#12 4.000   Downloaded clap_derive v4.6.1
+#12 4.012   Downloaded typenum v1.20.1
+#12 4.026   Downloaded regex v1.12.4
+#12 4.046   Downloaded aho-corasick v1.1.4
+#12 4.067   Downloaded clap_builder v4.6.0
+#12 4.089   Downloaded quote v1.0.46
+#12 4.099   Downloaded anstyle v1.0.14
+#12 4.103   Downloaded syn v2.0.118
+#12 4.129   Downloaded regex-syntax v0.8.11
+#12 4.143   Downloaded regex-automata v0.4.14
+#12 4.230    Compiling version_check v0.9.5
+#12 4.231    Compiling proc-macro2 v1.0.106
+#12 4.231    Compiling quote v1.0.46
+#12 4.231    Compiling unicode-ident v1.0.24
+#12 4.232    Compiling typenum v1.20.1
+#12 4.234    Compiling memchr v2.8.2
+#12 4.234    Compiling cfg-if v1.0.4
+#12 4.235    Compiling cpufeatures v0.2.17
+#12 4.235    Compiling heck v0.5.0
+#12 4.238    Compiling regex-syntax v0.8.11
+#12 4.243    Compiling anstyle v1.0.14
+#12 4.254    Compiling clap_lex v1.1.0
+#12 4.329    Compiling thiserror v2.0.18
+#12 4.359    Compiling base64 v0.22.1
+#12 4.408    Compiling hex v0.4.3
+#12 4.666    Compiling clap_builder v4.6.0
+#12 4.690    Compiling urlencoding v2.1.3
+#12 4.920    Compiling generic-array v0.14.7
+#12 5.494    Compiling aho-corasick v1.1.4
+#12 5.790    Compiling syn v2.0.118
+#12 6.427    Compiling block-buffer v0.10.4
+#12 6.427    Compiling crypto-common v0.1.7
+#12 6.557    Compiling digest v0.10.7
+#12 6.774    Compiling sha2 v0.10.9
+#12 6.775    Compiling sha1 v0.10.6
+#12 6.775    Compiling md-5 v0.10.6
+#12 7.896    Compiling regex-automata v0.4.14
+#12 12.68    Compiling thiserror-impl v2.0.18
+#12 12.99    Compiling clap_derive v4.6.1
+#12 14.84    Compiling clap v4.6.1
+#12 15.24    Compiling regex v1.12.4
+#12 16.38    Compiling rustchef v0.1.0 (/build)
+#12 19.51     Finished `release` profile [optimized] target(s) in 19.17s
+#12 DONE 19.6s
+
+#13 [runtime 2/2] COPY --from=builder /build/target/release/rustchef /usr/local/bin/rustchef
+#13 CACHED
+
+#14 exporting to image
+#14 exporting layers done
+#14 exporting manifest sha256:20473ac76b805a8b37c839ac5b1556e28dd8daf3ba6659c25b4c5b935d6f759e 0.0s done
+#14 exporting config sha256:76dca867550a29e28ee7ee1e2c8e78e040451a940031b35ee04a33a035b32bcc done
+#14 exporting attestation manifest sha256:468f6c612425f776185f0cb949c46efafbba6b50f9c5a8591abc6113bc62e0d8 0.1s done
+#14 exporting manifest list sha256:8a479c01c639a021dd2dd7c5fd3da7d885925828cb94cc05cf353a2257db822b
+#14 exporting manifest list sha256:8a479c01c639a021dd2dd7c5fd3da7d885925828cb94cc05cf353a2257db822b 0.0s done
+#14 naming to docker.io/library/rustchef:latest 0.0s done
+#14 unpacking to docker.io/library/rustchef:latest 0.0s done
+#14 DONE 0.3s

@@ -1,0 +1,13 @@
+$ printf '%s' 'hello' | docker run --rm -i rustchef base64
+aGVsbG8=
+
+$ printf '%s' 'hello' | docker run --rm -i rustchef hash --algo sha256
+2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824
+
+$ cat samples/log.txt | docker run --rm -i rustchef extract-ip
+10.0.0.5
+192.168.1.1
+203.0.113.7
+
+$ cat samples/plain.txt | docker run --rm -i rustchef entropy
+4.6421

@@ -1,0 +1,8 @@
+2024-01-15 08:12:34 INFO  Connection from 10.0.0.5 accepted by gateway 192.168.1.1
+2024-01-15 08:12:41 WARN  Failed login attempt for user alice@example.com from 203.0.113.7
+2024-01-15 08:13:02 INFO  User bob@example.com downloaded report via https://example.com/reports/q1.pdf
+2024-01-15 08:13:15 ERROR Backend 10.0.0.5 unreachable, retrying request to http://api.internal.local/health
+2024-01-15 08:14:00 INFO  Duplicate connection from 10.0.0.5 accepted by gateway 192.168.1.1
+2024-01-15 08:14:22 INFO  Newsletter sent to alice@example.com and carol@example.org
+2024-01-15 08:15:03 WARN  Suspicious payload referencing http://api.internal.local/health again
+2024-01-15 08:15:47 INFO  Admin dave@example.net reviewed audit log at https://example.com/admin/audit?id=42

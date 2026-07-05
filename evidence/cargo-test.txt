@@ -1,0 +1,70 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.18s
+     Running unittests src\lib.rs (target\debug\deps\rustchef-ca401fd7efd0a198.exe)
+
+running 26 tests
+test operations::analysis::tests::entropy_of_uniform_bytes_is_zero ... ok
+test operations::encoding::tests::base64_decode_rejects_invalid_input ... ok
+test operations::analysis::tests::entropy_of_two_equal_symbols_is_one_bit ... ok
+test operations::crypto::tests::xor_rejects_empty_key ... ok
+test operations::crypto::tests::xor_encodes_known_vector ... ok
+test operations::analysis::tests::stats_counts_known_vector ... ok
+test operations::crypto::tests::xor_decode_rejects_invalid_hex ... ok
+test operations::analysis::tests::entropy_of_empty_input_is_zero ... ok
+test operations::encoding::tests::hex_decode_rejects_odd_length_input ... ok
+test operations::crypto::tests::xor_round_trips ... ok
+test operations::encoding::tests::rot13_is_self_inverse ... ok
+test operations::encoding::tests::hex_encodes_known_vector ... ok
+test operations::encoding::tests::hex_decodes_known_vector ... ok
+test operations::encoding::tests::base64_decodes_known_vector ... ok
+test operations::encoding::tests::base64_encodes_known_vector ... ok
+test operations::encoding::tests::url_decodes_known_vector ... ok
+test operations::encoding::tests::url_encodes_known_vector ... ok
+test operations::encoding::tests::url_decode_rejects_non_utf8_result ... ok
+test operations::hashing::tests::sha256_matches_known_vector ... ok
+test operations::hashing::tests::sha1_matches_known_vector ... ok
+test operations::hashing::tests::sha512_matches_known_vector ... ok
+test operations::hashing::tests::md5_matches_known_vector ... ok
+test operations::extraction::tests::extracts_unique_emails_in_order ... ok
+test operations::extraction::tests::extracts_unique_urls_in_order ... ok
+test operations::extraction::tests::no_matches_returns_empty_string_not_an_error ... ok
+test operations::extraction::tests::extracts_unique_ips_in_order ... ok
+
+test result: ok. 26 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src\main.rs (target\debug\deps\rustchef-ff5782ec0ec3a926.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\cli.rs (target\debug\deps\cli-55986cb11f58d52c.exe)
+
+running 4 tests
+test stdin_input_produces_correct_output ... ok
+test invalid_input_exits_with_code_1_and_prints_error_to_stderr ... ok
+test help_lists_subcommands ... ok
+test file_input_produces_correct_output ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+   Doc-tests rustchef
+
+running 14 tests
+test src\operations\analysis.rs - operations::analysis::stats (line 8) ... ok
+test src\operations\analysis.rs - operations::analysis::entropy (line 35) ... ok
+test src\operations\crypto.rs - operations::crypto::xor (line 25) ... ok
+test src\operations\encoding.rs - operations::encoding::hex (line 65) ... ok
+test src\operations\encoding.rs - operations::encoding::base64 (line 21) ... ok
+test src\operations\encoding.rs - operations::encoding::base64 (line 29) ... ok
+test src\operations\encoding.rs - operations::encoding::hex (line 73) ... ok
+test src\operations\encoding.rs - operations::encoding::rot13 (line 143) ... ok
+test src\operations\extraction.rs - operations::extraction::emails (line 46) ... ok
+test src\operations\encoding.rs - operations::encoding::url (line 107) ... ok
+test src\operations\encoding.rs - operations::encoding::url (line 115) ... ok
+test src\operations\extraction.rs - operations::extraction::ips (line 28) ... ok
+test src\operations\extraction.rs - operations::extraction::urls (line 65) ... ok
+test src\operations\hashing.rs - operations::hashing::hash (line 40) ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+all doctests ran in 1.39s; merged doctests compilation took 1.12s
